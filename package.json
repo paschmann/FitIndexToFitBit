@@ -1,0 +1,35 @@
+{
+  "name": "fitindex-to-fitbit-converter",
+  "version": "1.0.0",
+  "description": "A utility to convert FitIndex smart scale CSV exports to Fitbit-compatible format",
+  "main": "convert.js",
+  "bin": {
+    "fitindex-to-fitbit": "./convert.js"
+  },
+  "scripts": {
+    "start": "node convert.js",
+    "convert": "node convert.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "fitindex",
+    "fitbit",
+    "health",
+    "weight",
+    "csv",
+    "converter",
+    "smart-scale"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/fitindex-to-fitbit-converter.git"
+  },
+  "dependencies": {
+    "papaparse": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
